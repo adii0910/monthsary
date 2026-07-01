@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Monthsary ✿</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,500;0,600;1,500&family=Caveat:wght@500;700&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bg-music" loop preload="auto">
+  <source src="./wave%20to%20earth.mp3" type="audio/mpeg">
+</audio>
+
+<div id="celebration-layer" class="celebration-layer" aria-hidden="true"></div>
+<div id="petals"></div>
+
+<section class="hero">
+  <div class="eyebrow">happy</div>
+  <h1 class="title">Monthsary <br> BEBII </h1>
+  <div class="names"> FORM <br><br>
+     ADII </div> 
+
+  <div class="stub">
+    <div class="stub-count">
+      <div class="num">294</div>
+      <div class="label">days together</div>
+    </div>
+    <div class="divider"></div>
+    <div class="stub-since">
+      since<br>
+      <b id="sinceDate">September 10, 2025</b>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <button id="music-toggle" class="music-toggle" type="button">▶ Play Music</button>
+    <div class="music-note">click before you scroll</div>
+    <div>our story so far</div>
+    <div class="arrow">↓</div>
+  </div>
+</section>
+
+<section class="memories">
+  <div class="section-head">
+    <div class="eyebrow">chapter one</div>
+    <h2>Little Moments</h2>
+  </div>
+
+  <div class="timeline">
+
+    <div class="memory">
+      <div class="date"><div class="date-card" style="--tilt:-2deg"><img src="1 (1).jpg" alt="memory one date"></div></div>
+      <div class="dot"></div>
+      <figure class="polaroid" style="--tilt:-3deg">
+        <img src="1 (1).jpg" alt="memory one"> 
+        <figcaption>cute</figcaption> 
+      </figure>
+    </div>
+
+    <div class="memory">
+      <div class="date"><div class="date-card" style="--tilt:2deg"><img src="1 (2).jpg" alt="memory two date"></div></div>
+      <div class="dot"></div>
+      <figure class="polaroid" style="--tilt:2deg">
+        <img src="1 (2).jpg" alt="memory two"> 
+        <figcaption>kiss</figcaption> 
+      </figure>
+    </div>
+
+    <div class="memory">
+      <div class="date"><div class="date-card" style="--tilt:-1.5deg"><img src="1 (3).jpg" alt="memory three date"></div></div>
+      <div class="dot"></div>
+      <figure class="polaroid" style="--tilt:-2deg">
+        <img src="1 (3).jpg" alt="memory three"> 
+        <figcaption>cute</figcaption>
+      </figure>
+    </div>
+
+    <div class="memory">
+      <div class="date"><div class="date-card" style="--tilt:2.5deg"><img src="1 (4).jpg" alt="memory four date"></div></div>
+      <div class="dot"></div>
+      <figure class="polaroid" style="--tilt:3deg">
+        <img src="1 (4).jpg" alt="memory four"> 
+        <figcaption>iloveyou</figcaption>
+      </figure>
+    </div>
+
+    <div class="memory">
+      <div class="date"><div class="date-card" style="--tilt:-1deg"><img src="1 (5).jpg" alt="memory five date"></div></div>
+      <div class="dot"></div>
+      <figure class="polaroid" style="--tilt:-1deg">
+        <img src="1 (5).jpg" alt="memory five"> 
+        <figcaption>sweet little smile</figcaption>
+      </figure>
+    </div>
+
+    <div class="memory">
+      <div class="date"><div class="date-card" style="--tilt:1.5deg"><img src="1 (6).jpg" alt="memory six date"></div></div>
+      <div class="dot"></div>
+      <figure class="polaroid" style="--tilt:1.5deg">
+        <img src="1 (6).jpg" alt="memory six"> 
+        <figcaption>our cozy little world</figcaption>
+      </figure>
+    </div>
+
+    <div class="memory">
+      <div class="date"><div class="date-card" style="--tilt:-1.8deg"><img src="1 (7).jpg" alt="memory seven date"></div></div>
+      <div class="dot"></div>
+      <figure class="polaroid" style="--tilt:-1.8deg">
+        <img src="1 (7).jpg" alt="memory seven"> 
+        <figcaption>tiny moments, big love</figcaption>
+      </figure>
+    </div>
+
+    <div class="memory">
+      <div class="date"><div class="date-card" style="--tilt:2deg"><img src="1 (8).jpg" alt="memory eight date"></div></div>
+      <div class="dot"></div>
+      <figure class="polaroid" style="--tilt:2deg">
+        <img src="1 (8).jpg" alt="memory eight"> 
+        <figcaption>always us</figcaption>
+      </figure>
+    </div>
+
+  </div>
+</section>
+
+<section class="letter-wrap">
+  <div class="letter">
+    <!-- EDIT: LETTER — write your own message below -->
+    <p>Happy Monthsary, my love. Thank you for making ordinary days feel extraordinary. Every smile, every hug, and every moment with you reminds me how lucky I am.</p>
+    <p>I can't wait to create more memories together. I love you today, tomorrow, and always. ❤️</p>
+    <div class="sign">— always yours</div>
+  </div>
+</section>
+
+<footer>made with ♡ for the both of us</footer>
+
+<script>
+  /* ============================================================
+     EDIT: START DATE — set the date you got together (YYYY, M-1, D)
+     Note: month is zero-indexed, so January = 0, February = 1, etc.
+     ============================================================ */
+  const startDate = new Date(2025, 8, 10); // September 10, 2025
+
+  const today = new Date();
+  const diffTime = today.setHours(0,0,0,0) - startDate.setHours(0,0,0,0);
+  const days = Math.max(0, Math.round(diffTime / 86400000));
+
+  const dayCount = document.querySelector('.stub-count .num');
+  if (dayCount) dayCount.textContent = days;
+  document.getElementById('sinceDate').textContent = startDate.toLocaleDateString('en-US', {
+    month: 'long', day: 'numeric', year: 'numeric'
+  });
+
+  // gentle floating petals
+  const petalContainer = document.getElementById('petals');
+  const symbols = ['✿','❀','♡'];
+  for(let i=0;i<14;i++){
+    const p = document.createElement('div');
+    p.className = 'petal';
+    p.textContent = symbols[Math.floor(Math.random()*symbols.length)];
+    p.style.left = Math.random()*100 + 'vw';
+    p.style.animationDuration = (10 + Math.random()*12) + 's';
+    p.style.animationDelay = (Math.random()*10) + 's';
+    p.style.fontSize = (14 + Math.random()*12) + 'px';
+    petalContainer.appendChild(p);
+  }
+
+  // fireworks + balloons on load
+  const celebrationLayer = document.getElementById('celebration-layer');
+  const colors = ['#ffd166', '#ff6b6b', '#ff8fab', '#8ec5ff', '#a7f3d0', '#ffffff'];
+
+  function createBalloons() {
+    for (let i = 0; i < 24; i++) {
+      const balloon = document.createElement('div');
+      balloon.className = 'balloon';
+      balloon.textContent = '🎈';
+      balloon.style.left = Math.random() * 100 + 'vw';
+      balloon.style.fontSize = (20 + Math.random() * 20) + 'px';
+      balloon.style.setProperty('--dur', (6 + Math.random() * 4) + 's');
+      balloon.style.setProperty('--dx', (Math.random() * 180 - 90) + 'px');
+      balloon.style.setProperty('--rot', (Math.random() * 30 - 15) + 'deg');
+      balloon.style.animationDelay = Math.random() * 0.5 + 's';
+      celebrationLayer.appendChild(balloon);
+    }
+  }
+
+  function createFireworks() {
+    for (let i = 0; i < 16; i++) {
+      const burst = document.createElement('div');
+      burst.className = 'firework';
+      burst.style.left = Math.random() * 100 + 'vw';
+      burst.style.top = (20 + Math.random() * 55) + 'vh';
+      burst.style.setProperty('--dur', (1.2 + Math.random() * 0.8) + 's');
+      for (let j = 0; j < 12; j++) {
+        const particle = document.createElement('span');
+        particle.className = 'particle';
+        particle.style.setProperty('--clr', colors[Math.floor(Math.random() * colors.length)]);
+        const angle = (j / 12) * Math.PI * 2;
+        const distance = 28 + Math.random() * 24;
+        particle.style.setProperty('--x', Math.cos(angle) * distance + 'px');
+        particle.style.setProperty('--y', Math.sin(angle) * distance + 'px');
+        particle.style.setProperty('--dur', (0.7 + Math.random() * 0.4) + 's');
+        burst.appendChild(particle);
+      }
+      burst.style.animationDelay = Math.random() * 0.4 + 's';
+      celebrationLayer.appendChild(burst);
+    }
+  }
+
+  window.addEventListener('load', () => {
+    const bgMusic = document.getElementById('bg-music');
+    const musicToggle = document.getElementById('music-toggle');
+
+    const tryPlayMusic = () => {
+      if (!bgMusic) return;
+      bgMusic.volume = 0.25;
+      bgMusic.play().catch(() => {});
+    };
+
+    if (musicToggle) {
+      musicToggle.addEventListener('click', () => {
+        tryPlayMusic();
+        musicToggle.textContent = '♫ Playing';
+      });
+    }
+
+    createBalloons();
+    setTimeout(createFireworks, 300);
+  });
+</script>
+
+</body>
+</html>
